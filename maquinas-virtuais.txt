@@ -1,0 +1,10 @@
+GUIA DE COMANDOS – MÁQUINAS VIRTUAIS
+
+1. lsblk -e7 -o NAME,SIZE,FSTYPE,MOUNTPOINTS
+   Apresenta os discos, partições, sistemas de ficheiros e pontos de montagem.
+
+2. df -h
+   Apresenta o espaço utilizado e disponível nos sistemas de ficheiros.
+
+3. free -h
+   Apresenta a utilização da memória RAM e da memória swap.

@@ -1,0 +1,10 @@
+GUIA DE COMANDOS GIT - TIAGO
+
+1. git status
+Apresenta o estado atual do repositório, indicando ficheiros modificados, novos ficheiros e ficheiros preparados para commit.
+
+2. git add
+Adiciona ficheiros à área de preparação (staging area), permitindo incluí-los no próximo commit.
+
+3. git log
+Apresenta o histórico de commits do repositório, permitindo consultar as alterações anteriormente registadas.

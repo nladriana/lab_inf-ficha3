@@ -1,0 +1,7 @@
+Guia de comandos Git - Afonso
+
+git clone - Clona um repositório remoto.
+git branch - Mostra os ramos existentes.
+git push - Envia os commits para o repositório remoto.
+
+git fetch - Atualiza as referências dos ramos remotos sem integrar as alterações.

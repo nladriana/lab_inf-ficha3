@@ -1,0 +1,5 @@
+Secção do Afonso – comandos Git
+
+git log --oneline – mostra o histórico de commits, um por linha.
+git diff – mostra as alterações que ainda não estão na área de preparação.
+git pull – recebe as novidades do GitHub e junta-as ao ramo atual.

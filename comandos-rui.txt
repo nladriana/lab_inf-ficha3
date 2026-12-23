@@ -1,0 +1,5 @@
+Secção do Rui – comandos Git
+
+git clone <url> – copia um repositório do GitHub para o computador, com todo o histórico.
+git switch -c <ramo> – cria um ramo novo e muda logo para ele.
+git push -u origin <ramo> – envia os commits do ramo para o GitHub e liga o ramo local ao remoto.
