@@ -1,0 +1,1 @@
+git show - Mostra os detalhes de um commit específico.
