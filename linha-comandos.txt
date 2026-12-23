@@ -1,0 +1,7 @@
+Guia de comandos da Atividade de Aula 1
+
+git --version - Mostra a versão do Git instalada no computador.
+
+git status - Mostra o estado atual do repositório.
+
+git log - Mostra o histórico de commits do repositório.
