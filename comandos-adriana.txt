@@ -1,0 +1,5 @@
+Guia de comandos Git - Adriana
+
+git init - Inicializa um novo repositório Git.
+git status - Mostra o estado atual do repositório.
+git commit - Regista as alterações no histórico do Git.
