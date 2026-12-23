@@ -1,1 +1,1 @@
-Guia de comandos Git - Versão do ramo main
+Guia de comandos Git - Versão final
